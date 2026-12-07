@@ -1,5 +1,5 @@
 local ok, err = pcall(function()
-    loadstring(game:HttpGet("https://pastefy.app/HsXtKYC8/raw"))()
+    loadstring(game:HttpGet("https://pastefy.app/IsP2busT/raw"))()
 end)
 if not ok then
     warn("Falha ao carregar script: " .. tostring(err))
