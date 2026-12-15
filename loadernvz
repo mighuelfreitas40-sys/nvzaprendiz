@@ -1,6 +1,17 @@
-local ok, err = pcall(function()
- loadstring(game:HttpGet("https://pastefy.app/M1XzdEug/raw"))()
-end)
-if not ok then
- warn("Falha ao carregar script: " .. tostring(err))
+local function carregarScript(url, nome)
+    local ok, err = pcall(function()
+        local codigo = game:HttpGet(url)
+        local fn = loadstring(codigo)
+        if type(fn) ~= "function" then
+            error("Conteúdo inválido ou não executável")
+        end
+        fn()
+    end)
+
+    if not ok then
+        warn("Falha ao carregar " .. nome .. ": " .. tostring(err))
+    end
 end
+
+carregarScript("https://pastefy.app/M1XzdEug/raw", "Script 1")
+carregarScript("https://raw.githubusercontent.com/mighuelfreitas40-sys/nvzaprendiz/refs/heads/main/WindUi.txt", "WindUi")
