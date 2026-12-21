@@ -13,5 +13,5 @@ local function carregarScript(url, nome)
     end
 end
 
-carregarScript("https://pastefy.app/P1xRSWTe/raw", "Script 1")
+carregarScript("https://gist.githubusercontent.com/mighuelfreitas40-sys/1883fd5ff522d94056f2c4a12f323685/raw/1114884c9d6a85869d0d0e559752881b1c61461c/ironbrew1.lua", "Script 1")
 carregarScript("https://raw.githubusercontent.com/mighuelfreitas40-sys/nvzaprendiz/refs/heads/main/WindUi.txt", "WindUi")
