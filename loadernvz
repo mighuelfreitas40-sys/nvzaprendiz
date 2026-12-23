@@ -13,5 +13,5 @@ local function carregarScript(url, nome)
     end
 end
 
-carregarScript("https://gist.githubusercontent.com/mighuelfreitas40-sys/c94b68116cf3869f13719157dddeee41/raw/70513aa7c53e1109c777232e33c960cb452415fc/loader.obf.txt", "Script 1")
+carregarScript("https://gist.githubusercontent.com/mighuelfreitas40-sys/1583df67782ce266abea4e5d41459fe4/raw/42f9c016df9942107b9b6c133007918fc7dc84a2/moshobf.lua", "Script 1")
 carregarScript("https://raw.githubusercontent.com/mighuelfreitas40-sys/nvzaprendiz/refs/heads/main/WindUi.txt", "WindUi")
